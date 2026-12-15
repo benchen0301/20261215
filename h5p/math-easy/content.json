@@ -1,0 +1,699 @@
+{
+  "introPage": {
+    "showIntroPage": false,
+    "startButtonText": "開始",
+    "introduction": ""
+  },
+  "progressType": "dots",
+  "passPercentage": 60,
+  "questions": [
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "subContentId": "89812f96-864e-4235-aeea-df4f8f4154f7",
+      "metadata": {
+        "title": "第 1 題：7 + 5 = ?"
+      },
+      "params": {
+        "question": "<p>請算一算：7 + 5 = ?</p>",
+        "answers": [
+          {
+            "text": "<div>11</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>12</div>",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>13</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": false,
+          "enableSolutionsButton": false,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": false,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "檢查",
+          "submitAnswerButton": "送出",
+          "showSolutionButton": "看答案",
+          "tryAgainButton": "再試一次",
+          "tipsLabel": "提示",
+          "scoreBarLabel": "得分 :num / :total",
+          "tipAvailable": "有提示",
+          "feedbackAvailable": "有回饋",
+          "readFeedback": "閱讀回饋",
+          "wrongAnswer": "答錯",
+          "correctAnswer": "答對",
+          "shouldCheck": "應選",
+          "shouldNotCheck": "不應選",
+          "noInput": "請先作答",
+          "a11yCheck": "檢查答案",
+          "a11yShowSolution": "顯示答案",
+          "a11yRetry": "重試"
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "media": {
+          "disableImageZooming": false
+        }
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "subContentId": "8e056918-fcb1-4959-b721-44bdaa3004bd",
+      "metadata": {
+        "title": "第 2 題：15 - 8 = ?"
+      },
+      "params": {
+        "question": "<p>請算一算：15 - 8 = ?</p>",
+        "answers": [
+          {
+            "text": "<div>6</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>7</div>",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>8</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": false,
+          "enableSolutionsButton": false,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": false,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "檢查",
+          "submitAnswerButton": "送出",
+          "showSolutionButton": "看答案",
+          "tryAgainButton": "再試一次",
+          "tipsLabel": "提示",
+          "scoreBarLabel": "得分 :num / :total",
+          "tipAvailable": "有提示",
+          "feedbackAvailable": "有回饋",
+          "readFeedback": "閱讀回饋",
+          "wrongAnswer": "答錯",
+          "correctAnswer": "答對",
+          "shouldCheck": "應選",
+          "shouldNotCheck": "不應選",
+          "noInput": "請先作答",
+          "a11yCheck": "檢查答案",
+          "a11yShowSolution": "顯示答案",
+          "a11yRetry": "重試"
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "media": {
+          "disableImageZooming": false
+        }
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "subContentId": "8821ea08-23d0-453f-97d0-08c08a9196d3",
+      "metadata": {
+        "title": "第 3 題：4 × 3 = ?"
+      },
+      "params": {
+        "question": "<p>請算一算：4 &times; 3 = ?</p>",
+        "answers": [
+          {
+            "text": "<div>10</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>12</div>",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>14</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": false,
+          "enableSolutionsButton": false,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": false,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "檢查",
+          "submitAnswerButton": "送出",
+          "showSolutionButton": "看答案",
+          "tryAgainButton": "再試一次",
+          "tipsLabel": "提示",
+          "scoreBarLabel": "得分 :num / :total",
+          "tipAvailable": "有提示",
+          "feedbackAvailable": "有回饋",
+          "readFeedback": "閱讀回饋",
+          "wrongAnswer": "答錯",
+          "correctAnswer": "答對",
+          "shouldCheck": "應選",
+          "shouldNotCheck": "不應選",
+          "noInput": "請先作答",
+          "a11yCheck": "檢查答案",
+          "a11yShowSolution": "顯示答案",
+          "a11yRetry": "重試"
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "media": {
+          "disableImageZooming": false
+        }
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "subContentId": "b73db3a2-b380-44af-9350-91d8bae63d8a",
+      "metadata": {
+        "title": "第 4 題：20 ÷ 5 = ?"
+      },
+      "params": {
+        "question": "<p>請算一算：20 &divide; 5 = ?</p>",
+        "answers": [
+          {
+            "text": "<div>3</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>4</div>",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>5</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": false,
+          "enableSolutionsButton": false,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": false,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "檢查",
+          "submitAnswerButton": "送出",
+          "showSolutionButton": "看答案",
+          "tryAgainButton": "再試一次",
+          "tipsLabel": "提示",
+          "scoreBarLabel": "得分 :num / :total",
+          "tipAvailable": "有提示",
+          "feedbackAvailable": "有回饋",
+          "readFeedback": "閱讀回饋",
+          "wrongAnswer": "答錯",
+          "correctAnswer": "答對",
+          "shouldCheck": "應選",
+          "shouldNotCheck": "不應選",
+          "noInput": "請先作答",
+          "a11yCheck": "檢查答案",
+          "a11yShowSolution": "顯示答案",
+          "a11yRetry": "重試"
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "media": {
+          "disableImageZooming": false
+        }
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "subContentId": "c51ac5c2-072d-4d1a-bd2e-0261713ecf7a",
+      "metadata": {
+        "title": "第 5 題：9 + 6 = ?"
+      },
+      "params": {
+        "question": "<p>請算一算：9 + 6 = ?</p>",
+        "answers": [
+          {
+            "text": "<div>14</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>15</div>",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>16</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": false,
+          "enableSolutionsButton": false,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": false,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "檢查",
+          "submitAnswerButton": "送出",
+          "showSolutionButton": "看答案",
+          "tryAgainButton": "再試一次",
+          "tipsLabel": "提示",
+          "scoreBarLabel": "得分 :num / :total",
+          "tipAvailable": "有提示",
+          "feedbackAvailable": "有回饋",
+          "readFeedback": "閱讀回饋",
+          "wrongAnswer": "答錯",
+          "correctAnswer": "答對",
+          "shouldCheck": "應選",
+          "shouldNotCheck": "不應選",
+          "noInput": "請先作答",
+          "a11yCheck": "檢查答案",
+          "a11yShowSolution": "顯示答案",
+          "a11yRetry": "重試"
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "media": {
+          "disableImageZooming": false
+        }
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "subContentId": "f7d1ddf6-ee6c-4374-baba-dc21424cf349",
+      "metadata": {
+        "title": "第 6 題：18 - 9 = ?"
+      },
+      "params": {
+        "question": "<p>請算一算：18 - 9 = ?</p>",
+        "answers": [
+          {
+            "text": "<div>8</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>9</div>",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>10</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": false,
+          "enableSolutionsButton": false,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": false,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "檢查",
+          "submitAnswerButton": "送出",
+          "showSolutionButton": "看答案",
+          "tryAgainButton": "再試一次",
+          "tipsLabel": "提示",
+          "scoreBarLabel": "得分 :num / :total",
+          "tipAvailable": "有提示",
+          "feedbackAvailable": "有回饋",
+          "readFeedback": "閱讀回饋",
+          "wrongAnswer": "答錯",
+          "correctAnswer": "答對",
+          "shouldCheck": "應選",
+          "shouldNotCheck": "不應選",
+          "noInput": "請先作答",
+          "a11yCheck": "檢查答案",
+          "a11yShowSolution": "顯示答案",
+          "a11yRetry": "重試"
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "media": {
+          "disableImageZooming": false
+        }
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "subContentId": "4dcb6324-7610-49e6-aa70-805c644db51b",
+      "metadata": {
+        "title": "第 7 題：6 × 5 = ?"
+      },
+      "params": {
+        "question": "<p>請算一算：6 &times; 5 = ?</p>",
+        "answers": [
+          {
+            "text": "<div>25</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>30</div>",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>35</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": false,
+          "enableSolutionsButton": false,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": false,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "檢查",
+          "submitAnswerButton": "送出",
+          "showSolutionButton": "看答案",
+          "tryAgainButton": "再試一次",
+          "tipsLabel": "提示",
+          "scoreBarLabel": "得分 :num / :total",
+          "tipAvailable": "有提示",
+          "feedbackAvailable": "有回饋",
+          "readFeedback": "閱讀回饋",
+          "wrongAnswer": "答錯",
+          "correctAnswer": "答對",
+          "shouldCheck": "應選",
+          "shouldNotCheck": "不應選",
+          "noInput": "請先作答",
+          "a11yCheck": "檢查答案",
+          "a11yShowSolution": "顯示答案",
+          "a11yRetry": "重試"
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "media": {
+          "disableImageZooming": false
+        }
+      }
+    },
+    {
+      "library": "H5P.MultiChoice 1.16",
+      "subContentId": "8887f065-d8c3-4b5b-b73b-262e0e34190c",
+      "metadata": {
+        "title": "第 8 題：36 ÷ 6 = ?"
+      },
+      "params": {
+        "question": "<p>請算一算：36 &divide; 6 = ?</p>",
+        "answers": [
+          {
+            "text": "<div>5</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>6</div>",
+            "correct": true,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          },
+          {
+            "text": "<div>7</div>",
+            "correct": false,
+            "tipsAndFeedback": {
+              "tip": "",
+              "chosenFeedback": "",
+              "notChosenFeedback": ""
+            }
+          }
+        ],
+        "behaviour": {
+          "enableRetry": false,
+          "enableSolutionsButton": false,
+          "enableCheckButton": true,
+          "type": "single",
+          "singlePoint": true,
+          "randomAnswers": false,
+          "showSolutionsRequiresInput": true,
+          "confirmCheckDialog": false,
+          "confirmRetryDialog": false,
+          "autoCheck": true,
+          "passPercentage": 100,
+          "showScorePoints": true
+        },
+        "UI": {
+          "checkAnswerButton": "檢查",
+          "submitAnswerButton": "送出",
+          "showSolutionButton": "看答案",
+          "tryAgainButton": "再試一次",
+          "tipsLabel": "提示",
+          "scoreBarLabel": "得分 :num / :total",
+          "tipAvailable": "有提示",
+          "feedbackAvailable": "有回饋",
+          "readFeedback": "閱讀回饋",
+          "wrongAnswer": "答錯",
+          "correctAnswer": "答對",
+          "shouldCheck": "應選",
+          "shouldNotCheck": "不應選",
+          "noInput": "請先作答",
+          "a11yCheck": "檢查答案",
+          "a11yShowSolution": "顯示答案",
+          "a11yRetry": "重試"
+        },
+        "overallFeedback": [
+          {
+            "from": 0,
+            "to": 100
+          }
+        ],
+        "media": {
+          "disableImageZooming": false
+        }
+      }
+    }
+  ],
+  "disableBackwardsNavigation": false,
+  "randomQuestions": false,
+  "endGame": {
+    "showResultPage": true,
+    "showSolutionButton": true,
+    "showRetryButton": true,
+    "noResultMessage": "完成",
+    "message": "你的成績：",
+    "overallFeedback": [
+      {
+        "from": 0,
+        "to": 100,
+        "feedback": "做得好！看看右邊的知識樹長得如何。"
+      }
+    ],
+    "solutionButtonText": "看答案",
+    "retryButtonText": "再試一次",
+    "finishButtonText": "完成",
+    "submitButtonText": "送出",
+    "showAnimations": false,
+    "skippable": false,
+    "skipButtonText": "略過"
+  },
+  "override": {
+    "checkButton": true
+  },
+  "texts": {
+    "prevButton": "上一題",
+    "nextButton": "下一題",
+    "finishButton": "完成",
+    "submitButton": "送出",
+    "textualProgress": "第 @current 題，共 @total 題",
+    "jumpToQuestion": "第 %d 題，共 %total 題",
+    "questionLabel": "題目",
+    "readSpeakerProgress": "第 @current 題，共 @total 題",
+    "unansweredText": "未作答",
+    "answeredText": "已作答",
+    "currentQuestionText": "目前題目",
+    "navigationLabel": "題目"
+  }
+}

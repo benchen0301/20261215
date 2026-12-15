@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>國小數學題目｜知識樹測驗</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-title">
+      <h1>國小數學題目</h1>
+      <p>答對題目，幫知識樹種一顆蘋果！</p>
+    </div>
+    <label class="difficulty-control" for="difficulty-select">
+      題庫選項
+      <select id="difficulty-select" aria-describedby="difficulty-message">
+        <option value="easy">簡單</option>
+        <option value="hard">困難</option>
+      </select>
+    </label>
+  </header>
+
+  <main id="app">
+    <p id="difficulty-message" class="notice" role="status">
+      題目是加減乘除選擇題。可用右上角選單切換簡單或困難題庫。
+    </p>
+
+    <div class="activity-grid">
+      <section id="h5p-area" class="panel" aria-labelledby="quiz-heading">
+        <h2 id="quiz-heading">作答區</h2>
+        <div id="h5p-container">
+          <p>題目載入中，請稍候……</p>
+        </div>
+      </section>
+
+      <section id="p5-area" class="panel" aria-labelledby="tree-heading">
+        <h2 id="tree-heading">我的蘋果樹</h2>
+        <div id="tree-canvas" aria-label="答對時會長出紅色蘋果的樹"></div>
+        <p class="tree-hint">每答對一題，樹上就會多一顆紅蘋果。</p>
+      </section>
+    </div>
+
+    <section id="answer-area" class="panel" aria-labelledby="answer-heading">
+      <div class="answer-heading">
+        <h2 id="answer-heading">作答紀錄</h2>
+        <p id="answer-summary" aria-live="polite">完成一題後，這裡會顯示答題結果。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">題數</th>
+              <th scope="col">結果</th>
+              <th scope="col">作答時間</th>
+            </tr>
+          </thead>
+          <tbody id="answer-list">
+            <tr id="empty-record">
+              <td colspan="3">目前還沒有作答紀錄。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="lib/p5.min.js"></script>
+  <script src="h5p-player/main.bundle.js"></script>
+  <script>
+    const H5PPlayer = window.H5PStandalone.H5P;
+    const H5P_LIBRARY_PATH = 'h5p/quiz';
+    const MATH_CONTENT_PATHS = {
+      easy: 'h5p/math-easy',
+      hard: 'h5p/math-hard'
+    };
+    let h5pLoadNumber = 0;
+
+    window.loadH5P = async (difficulty) => {
+      const el = document.getElementById('h5p-container');
+      const currentLoad = ++h5pLoadNumber;
+      const contentPath = MATH_CONTENT_PATHS[difficulty];
+
+      if (!contentPath) {
+        throw new Error('找不到所選難度的數學題庫設定。');
+      }
+
+      el.replaceChildren();
+      const loading = document.createElement('p');
+      loading.textContent = '數學題目載入中，請稍候……';
+      el.appendChild(loading);
+
+      try {
+        const [manifestResponse, contentResponse] = await Promise.all([
+          fetch(H5P_LIBRARY_PATH + '/h5p.json'),
+          fetch(contentPath + '/content.json')
+        ]);
+        if (!manifestResponse.ok) {
+          throw new Error('找不到 H5P 題庫設定檔：' + H5P_LIBRARY_PATH + '/h5p.json');
+        }
+        if (!contentResponse.ok) {
+          throw new Error('找不到數學題目檔：' + contentPath + '/content.json');
+        }
+        await new H5PPlayer(el, {
+          h5pJsonPath: H5P_LIBRARY_PATH,
+          contentJsonPath: contentPath,
+          librariesPath: H5P_LIBRARY_PATH,
+          frameJs: 'h5p-player/frame.bundle.js',
+          frameCss: 'h5p-player/styles/h5p.css'
+        });
+        if (currentLoad !== h5pLoadNumber) return null;
+        loading.remove();
+        return el.querySelector('iframe');
+      } catch (error) {
+        if (currentLoad === h5pLoadNumber) {
+          const warning = document.createElement('p');
+          warning.className = 'warn';
+          warning.textContent = '數學題庫載入失敗：' + error.message +
+            '。請用 Live Server 開啟網頁，並確認題庫檔案都已放入資料夾。';
+          el.replaceChildren(warning);
+        }
+        console.error(error);
+        return null;
+      }
+    };
+    window.h5pReady = window.loadH5P('easy');
+  </script>
+  <script src="bridge.js"></script>
+  <script src="sketch.js"></script>
+</body>
+</html>
